@@ -1,0 +1,67 @@
+{
+  "state_applications": 1669,
+  "state_food_drink": 1074,
+  "state_not_food": 595,
+  "city_filings": 4148,
+  "city_new_since_prev": 737,
+  "duplicates_merged": 31,
+  "same_address_only": 150,
+  "no_link": 762,
+  "candidates": 162,
+  "leads": 52,
+  "verified": 25,
+  "probable": 27,
+  "rep_confirmed": 0,
+  "review": 110,
+  "rejected_by_rep": 0,
+  "class_group": 29,
+  "class_franchise": 0,
+  "class_national_chain": 0,
+  "class_concession": 23,
+  "new_7d": 2,
+  "new_30d": 9,
+  "new_90d": 23,
+  "links_rejected": 0,
+  "top10": [
+    {
+      "trade_name": "Sushi Roll Club",
+      "score": 87
+    },
+    {
+      "trade_name": "Major Management TCZ LLC",
+      "score": 85
+    },
+    {
+      "trade_name": "Bklyn Larder",
+      "score": 77
+    },
+    {
+      "trade_name": "El Gallo Negro",
+      "score": 77
+    },
+    {
+      "trade_name": "Mermaid",
+      "score": 75
+    },
+    {
+      "trade_name": "The Greats of Craft",
+      "score": 73
+    },
+    {
+      "trade_name": "Casa Carmen",
+      "score": 73
+    },
+    {
+      "trade_name": "Felice",
+      "score": 73
+    },
+    {
+      "trade_name": "ZURUTTO RAMEN",
+      "score": 71
+    },
+    {
+      "trade_name": "King Fish Int",
+      "score": 71
+    }
+  ]
+}

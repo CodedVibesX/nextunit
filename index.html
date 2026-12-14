@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nextunit | NYC restaurant filings</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./web/icon.png">
+  <link rel="stylesheet" href="./web/styles.css">
+  <script type="module" src="./web/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#detail">Skip to account</a>
+  <header>
+    <div class="wrap bar">
+      <h1><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+        <path d="M7 23L23 7" stroke="currentColor" stroke-width="3"/>
+        <circle cx="7" cy="23" r="6" fill="currentColor"/>
+        <circle cx="23" cy="7" r="5" stroke="currentColor" stroke-width="3" fill="none"/>
+      </svg>Nextunit</h1>
+      <div class="intro"><strong>NYC restaurant filings</strong> · <span id="asof">Loading snapshot</span>
+        <div>Nothing on this page confirms an opening.</div>
+      </div>
+      <nav><a href="#sources">Sources</a><a class="primary" href="#export">Export</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <p id="error" role="alert"></p>
+    <noscript>Enable JavaScript to view accounts.</noscript>
+    <div id="workspace" hidden>
+      <section aria-label="Screening results" id="counts"></section>
+      <div class="workspace">
+        <aside id="queue" aria-label="Accounts"></aside>
+        <article id="detail" tabindex="-1" aria-label="Account detail">
+          <div role="status" aria-live="polite" aria-atomic="true" id="changes"></div>
+          <div id="account"></div>
+        </article>
+      </div>
+      <section id="export" class="panel">
+        <h2>Export to HubSpot</h2>
+        <p>One company per lead. Use nextunit_key to match accounts on import. Filters only affect the lists.</p>
+        <label for="rep">HubSpot column "Company owner" is the rep who works the account.</label>
+        <input id="rep" placeholder="Rep name (optional)" maxlength="80" autocomplete="off">
+        <div id="preview"></div>
+        <div class="actions">
+          <button class="primary" id="csv">Download HubSpot file</button>
+          <button id="json">Download corrections</button>
+          <span role="status" id="exportStatus"></span>
+        </div>
+        <div id="history"></div>
+      </section>
+      <footer id="sources" class="panel"></footer>
+    </div>
+  </main>
+</body>
+</html>
